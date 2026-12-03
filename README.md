@@ -12,7 +12,7 @@ Full-stack MERN platform for crowdsourced ocean hazard reporting, live geospatia
 ## Tech Stack
 - **Frontend:** React (Vite), Tailwind CSS, Leaflet.js, Recharts, Lucide React
 - **Backend:** Node.js, Express.js, JWT Authentication
-- **Database:** MongoDB (Mongoose with `2dsphere` GeoJSON indexing)
+- **Database:** MongoDB
 
 ## Run Locally
 
